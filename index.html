@@ -589,10 +589,10 @@ tr.sel td{background:#FFF3CF!important}
 footer{background:#0C463E;color:#D6EFEA;font-size:14px;padding:18px 0}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .flogos{width:min(1180px,100% - 32px);margin:0 auto 14px;padding:4px 0 16px;display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;border-bottom:1px solid rgba(214,239,234,.22)}
-.fl{display:flex;align-items:center;gap:12px}.fl-lab{font-size:13.5px;color:#BFE3DC}
+.flogos .fl{display:flex;align-items:center;gap:12px}.fl-lab{font-size:13.5px;color:#BFE3DC}
 .fl-img{display:inline-flex;background:#fff;border-radius:14px;padding:8px 12px;box-shadow:0 6px 16px -10px rgba(0,0,0,.5)}.fl-img img{display:block;height:80px;width:auto}
 footer a{color:#FFD08A}footer a:hover{color:#fff}
-@media (max-width:600px){.flogos{padding:4px 0 14px;gap:12px 18px}.fl{flex-direction:column;align-items:flex-start;gap:6px}.fl-img img{height:64px}}
+@media (max-width:600px){.flogos{padding:4px 0 14px;gap:12px 18px}.flogos .fl{flex-direction:column;align-items:flex-start;gap:6px}.fl-img img{height:64px}}
 @media(max-width:600px){
  table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:2px solid #E9F1EF}
  .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;background:none!important}
@@ -959,7 +959,7 @@ html body .hero,html.ny body .hero{background-size:cover;background-position:22%
 .sspg{font-family:var(--f-d);font-weight:700;color:var(--w)}
 .sfb{display:flex;align-items:center;gap:10px;width:100%;min-height:50px;margin:14px 0;padding:6px 18px;border:1px solid #D3E0E7;border-radius:14px;background:#FBFDFE;font-family:var(--f-d);font-weight:600;font-size:16.5px;color:#8F3C02;text-align:left;cursor:pointer}.sfb::before{content:"+";font-size:20px;line-height:1}.sfb[aria-expanded="true"]::before{content:"−"}.sfb:focus-visible{outline:3px solid #1F5F82;outline-offset:2px}
 @media screen{.sfb[aria-expanded="false"]~*:not(.dcw){display:none!important}}@media print{.sfb{display:none}}
-.fl{animation:fl 3.2s ease-out}@keyframes fl{0%,55%{background:#FFF1B8;box-shadow:0 0 0 6px #FFF1B8}100%{background:transparent;box-shadow:0 0 0 6px transparent}}
+.fl{animation:flhi 3.2s ease-out}@keyframes flhi{0%,55%{background:#FFF1B8;box-shadow:0 0 0 6px #FFF1B8}100%{background:transparent;box-shadow:0 0 0 6px transparent}}
 .gsb{margin-top:46px}
 .natx h4{margin:18px 0 4px;font-size:18px;color:#13294B}.natx p{max-width:78ch}
 .hero .banner{background:rgba(255,255,255,.80);color:#33474F;border-color:transparent}
