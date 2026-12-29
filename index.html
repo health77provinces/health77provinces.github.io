@@ -72,7 +72,7 @@ p{margin:0}button,input,select{font:inherit;color:inherit}
 .hero .banner{font-size:13.5px;line-height:1.55;padding:8px 12px;margin-top:18px;max-width:60ch}
 .board{display:grid;gap:14px;justify-items:center}
 .hmap path{transition:fill .7s,opacity .7s}
-.fcard{position:relative;width:min(440px,100%);background:#fff;border-radius:24px;padding:18px 20px 14px;box-shadow:0 26px 44px -24px rgba(13,76,128,.6);border-top:6px solid var(--fc,#E25B0E)}
+.fcard{position:relative;width:min(440px,100%);background:#fff;border-radius:24px;padding:18px 20px 14px;box-shadow:0 26px 44px -24px rgba(13,76,128,.6);border-top:6px solid var(--fm,#FF8A4C)}
 .fsrc{margin:0;font-family:var(--f-d);font-weight:600;font-size:13.5px;color:var(--fc,#E25B0E)}
 .fclaim{margin:6px 0 0;font-family:var(--f-d);font-weight:700;font-size:21px;line-height:1.38;color:#13294B;min-height:3.9em}
 .fnote{margin:6px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink-2);min-height:3.1em}
@@ -793,8 +793,8 @@ body{background:var(--paper);color:var(--ink)}
 html body #agn,html body #guide,html body #stories,html body #nation,html body #check,html body #diff,html body #map,html body #file,html body #sspov,html body #plan,html body #frame,html body #travel,html body #market,html body #hub,html body #dbs,html body #lab,html body #start{background:none}
 :where(a){color:#0B5E8A}
 /* หน้าแรก */
-html body .hero{background:#D8EEEE url(wc/hero.webp) center top/cover no-repeat;padding-top:64px}
-html.ny body .hero{background:#D8EEEE url(wc/hero-ny.webp) center top/cover no-repeat;padding-top:64px}
+html body .hero{background:#EAF7F8 url(wc/hero2.webp) center top/cover no-repeat;padding-top:64px}
+html.ny body .hero{background:#EAF7F8 url(wc/hero2-ny.webp) center top/cover no-repeat;padding-top:64px}
 html body .hero .cloud,html body .hero .sand,html body .nyl,html body .nyf{display:none!important}
 html body .hero::after{background:linear-gradient(rgba(248,251,251,0),var(--paper));clip-path:none;height:120px}
 html body .hero .hook,html body .hero .why,html body .hero .qsearch label,html.ny body .hero .hook,html.ny body .hero .why,html.ny body .hero .qsearch label{color:#0B2B3C;text-shadow:none}
@@ -946,7 +946,7 @@ html body .hero,html.ny body .hero{background-size:cover;background-position:22%
 /* แก้ตามผู้ตรวจ */
 .fdots{display:none}
 .fnx{min-height:44px;padding:6px 14px;border-radius:999px;border:1.5px solid #C9DAE0;background:#fff;color:#14518F;font-family:var(--f-d);font-weight:600;font-size:15px;cursor:pointer}.fnx:hover{border-color:currentColor}.fnx:focus-visible{outline:3px solid #13294B;outline-offset:2px}.fnx small{font-weight:400;font-size:14px;color:var(--ink-2)}
-.fkey{margin:10px 0 0;padding-top:9px;border-top:1px solid #E1EAEC;font-size:14.5px;line-height:1.5;color:var(--ink-2)}.fkey i{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--fc,#E25B0E);vertical-align:-2px;margin-right:7px}
+.fkey{margin:10px 0 0;padding-top:9px;border-top:1px solid #E1EAEC;font-size:14.5px;line-height:1.5;color:var(--ink-2)}.fkey i{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--fm,#FF8A4C);vertical-align:-2px;margin-right:7px}
 .fnav{flex-wrap:wrap;gap:4px 12px}.fmore{flex:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:0;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 #heroMap path.me{stroke:#0B2B3C;stroke-width:4;paint-order:stroke}
 @media(min-width:901px){.hero .wrap{align-items:start}.hero .board{--mh:max(500px,min(calc(100vh - 175px),620px));margin-top:26px}}
@@ -1428,11 +1428,11 @@ if(S3&&RTD&&RTD.P)S3.TH.roadTop=Object.entries(RTD.P).filter(x=>x[1]&&x[1].r!=nu
   F.push({c:'#1A8FB0',src:'แผนยกระดับความมั่นคงของมนุษย์ ปี 2569',claim:`ใน ${HSR.provNoPlan} จังหวัด มีตัวชี้วัดความมั่นคงของมนุษย์ที่ควรพัฒนา แต่ยังไม่ปรากฏแผนระดับประเทศในรายงานของ สป.พม.`,note:`${ni} จาก 36 ตัวชี้วัดยังไม่ปรากฏแผนยกระดับในรายงาน จังหวัดจึงควรกำหนดเจ้าภาพในแผนของตนเอง`,hl:np,ring:null,href:'#hsrplan',key:[HSR.provNoPlan+' จังหวัด']});}
  if(ADL&&ADL.TH&&ADL.TH.h69){const T=ADL.TH.h69,L=Object.keys(ADL.P).filter(n=>ADL.P[n].h69).map(n=>[n,ADL.P[n].h69[6]]).sort((a,b)=>a[1]-b[1]),lo=L.filter(x=>x[1]<50),op=OPP?lo.filter(x=>OPP.P[x[0]]):[],cd=Object.keys(PBYC).find(c=>PBYC[c]===L[0][0]);
   F.push({c:'#B5427A',src:'ผลคัดกรอง ADL ผู้สูงอายุ HDC ปีงบประมาณ 2569',claim:`ผู้สูงอายุ ${fi(T[0]-T[1])} คนใน 76 จังหวัด ยังไม่มีผลคัดกรองความสามารถในการทำกิจวัตรประจำวันในรายงาน`,note:`${lo.length} จังหวัดคัดกรองได้ไม่ถึงครึ่ง ต่ำที่สุดที่${lo[0][0]} (ร้อยละ ${f2(lo[0][1])}) ${lo[1][0]} (${f2(lo[1][1])}) และ${lo[2][0]} (${f2(lo[2][1])})${op.length?` ในจำนวนนี้เป็นจังหวัดในโครงการ One Plan Plus ${op.length} จังหวัด คือ ${op.map(x=>x[0]).join(' ')}`:''} จังหวัดที่ไม่รู้สถานะผู้สูงอายุจะวางแผนดูแลผู้ติดบ้านติดเตียงได้ไม่ครบ ข้อมูลนี้ไม่รวมกรุงเทพมหานคร`,hl:lo.map(x=>x[0]),ring:L[0][0],href:'#adlx',key:[fi(T[0]-T[1])]});NATX.push(`<div class="natx" id="adlx"><h4>ผู้สูงอายุที่ยังไม่มีผลคัดกรองความสามารถในกิจวัตรประจำวัน</h4><p>ผู้สูงอายุในเขตรับผิดชอบของหน่วยบริการ 76 จังหวัดมี ${fi(T[0])} คน มีผลคัดกรองแล้ว ${fi(T[1])} คน ยังไม่มีผลในรายงาน ${fi(T[0]-T[1])} คน (HDC ปีงบประมาณ 2569 ไม่รวมกรุงเทพมหานคร) ${lo.length} จังหวัดคัดกรองได้ไม่ถึงครึ่ง ได้แก่ ${lo.map(x=>x[0]+' ร้อยละ '+f2(x[1])).join(' • ')} ดูรายอำเภอได้ในแฟ้มจังหวัด แท็บ 6 หัวข้อผู้สูงอายุในจังหวัด</p></div>`);}
- const paths=[...svgH.querySelectorAll('path')],card=$('fCard'),dots=$('fDots');let fi_=0,tmr=null,hold=false;
+ const FMAP={'#E25B0E':'#FF8A4C','#1E9282':'#2FBFA9','#C2362F':'#F26B5E','#6B4FC8':'#9A82F0','#8A5A00':'#FFBE3D','#2F6FB2':'#4FA3EE','#4A6FA5':'#6FA8E8','#1A8FB0':'#34B6D9','#B5427A':'#F07FB2'},paths=[...svgH.querySelectorAll('path')],card=$('fCard'),dots=$('fDots');let fi_=0,tmr=null,hold=false;
  dots.innerHTML=F.map((f,i)=>`<button type="button" role="tab" aria-label="ข้อค้นพบที่ ${i+1} จาก ${F.length}" data-i="${i}"></button>`).join('');
- const show=i=>{fi_=(i+F.length)%F.length;const f=F[fi_],H=new Set(f.hl);card.style.setProperty('--fc',f.c);
+ const show=i=>{fi_=(i+F.length)%F.length;const f=F[fi_],H=new Set(f.hl);card.style.setProperty('--fc',f.c);card.style.setProperty('--fm',FMAP[f.c]||f.c);
   $('fSrc').textContent=f.src;$('fClaim').textContent=f.claim;$('fNote').textContent=f.note;$('fMore').href=f.href;$('fNo').textContent=(fi_+1)+' จาก '+F.length;
-  paths.forEach(el=>{const on=H.has(el.dataset.n);el.style.fill=on?f.c:'#FFF6EC';el.style.opacity=on?1:.75});ringTo(f.ring);
+  paths.forEach(el=>{const on=H.has(el.dataset.n);el.style.fill=on?(FMAP[f.c]||f.c):'#CFE7EB';el.style.opacity=1});ringTo(f.ring);
   dots.querySelectorAll('button').forEach((b,k)=>{b.setAttribute('aria-selected',k===fi_);b.tabIndex=k===fi_?0:-1});
   card.classList.remove('sw');void card.offsetWidth;card.classList.add('sw')};
  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,start=()=>{};$('fNx').addEventListener('click',()=>show(fi_+1));$('fMore').addEventListener('click',()=>{const f=F[fi_];if(f.key)seekTo(f.href,f.key)});
