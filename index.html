@@ -980,6 +980,25 @@ html body .hero,html.ny body .hero{background-size:cover;background-position:22%
 @media(min-width:901px){.fhead.pv{padding-top:26px;min-height:262px;align-content:flex-start;background:linear-gradient(90deg,#fff 30%,rgba(255,255,255,.72) 42%,rgba(255,255,255,0) 58%),linear-gradient(rgba(255,255,255,0) 196px,#fff 258px),var(--pv) 100% 22%/auto 300px no-repeat}
 .fhead.pv{justify-content:flex-start}.fhead.pv .fhn{flex:0 0 100%;padding-right:46%}.fhead.pv .copyrow{margin-top:6px}.fhead.pv>a{margin-top:6px}.fhead.pv .pvc{top:auto;right:28px;bottom:12px}}
 @media print{.exb,.gsb,.pvf,.pvc{display:none!important}.sbd,.hero,.fhead.pv{background:none!important}.fhead.pv{padding-top:4px!important;min-height:0!important}}
+
+/* สีประจำก้าว: พื้นและหัวเรื่องของเนื้อหาใช้สีเดียวกับแถบเปิดก้าว */
+html body{
+--t1:#EFEAFD;--t2:#FDEBE6;--t3:#DDF4EE;--t4:#E0EFFD;--t5:#FFEDD6;--t6:#FBE6F1;--t7:#E3F0F7;--ink-2:#3C4E59}
+html body #agn,html body #guide{--paper:var(--t1);background:var(--t1)}
+html body #stories,html body #nation{--paper:var(--t2);background:var(--t2)}
+html body #check{--paper:var(--t3);background:var(--t3)}
+html body #diff,html body #map,html body #file{--paper:var(--t4);background:var(--t4)}
+html body #sspov{--paper:var(--t5);background:var(--t5)}
+html body #draft,html body #plan,html body #frame,html body #travel{--paper:var(--t6);background:var(--t6)}
+html body #market,html body #hub,html body #dbs,html body #lab{--paper:var(--t7);background:var(--t7)}
+html body .sbd[data-s="1"]{--paper:var(--t1)}html body .sbd[data-s="2"]{--paper:var(--t2)}html body .sbd[data-s="3"]{--paper:var(--t3)}
+html body .sbd[data-s="4"]{--paper:var(--t4)}html body .sbd[data-s="5"]{--paper:var(--t5)}html body .sbd[data-s="6"]{--paper:var(--t6)}
+html body .sbd{--pv:#F8FBFB;margin-top:0}
+html body .sbd[data-s="2"]{--pv:var(--t1)}html body .sbd[data-s="3"]{--pv:var(--t2)}html body .sbd[data-s="4"]{--pv:var(--t3)}html body .sbd[data-s="5"]{--pv:var(--t4)}html body .sbd[data-s="6"]{--pv:var(--t5)}
+@media screen{html body .sbd{background:linear-gradient(var(--pv),rgba(255,255,255,0) 15%,rgba(255,255,255,0) 84%,var(--paper)),linear-gradient(90deg,color-mix(in srgb,var(--paper) 88%,transparent),color-mix(in srgb,var(--paper) 80%,transparent) 46%,transparent 66%),var(--b) var(--p) 42%/cover no-repeat}}
+@media screen and (max-width:900px){html body .sbd{background:linear-gradient(var(--pv),transparent 60px),linear-gradient(transparent calc(100% - 34px),var(--paper)),linear-gradient(var(--paper) calc(100% - 232px),transparent calc(100% - 150px)),var(--b) var(--p) 100%/auto 236px no-repeat}}
+html body section:not(#start):not(#trust) .sh h2{color:var(--sd)}
+html body .sh h2::after,html.ny body .sh h2::after{opacity:1!important}
 </style></head>
 <body>
 <script>/* ธีมปีใหม่ แสดงถึง 3 ม.ค. 2570 เวลาไทย แล้วกลับเป็นแบบเดิมเอง */if(Date.now()<Date.parse("2027-01-04T00:00:00+07:00"))document.documentElement.classList.add("ny")</script>
